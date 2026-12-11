@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: software
+message: "If you use caddy-mib in research, benchmarks, or production documentation, please cite it as below."
+title: "caddy-mib"
+abstract: "Track and ban client IPs generating repetitive errors on Caddy"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/caddy-mib"
+url: "https://github.com/fabriziosalmi/caddy-mib"
+license: "AGPL-3.0"
+version: "1.0.1"
+date-released: "2025-05-25"
+keywords:
+  - "caddy"
+  - "ip-ban"
+  - "middleware"
+  - "rate-limiting"
+  - "security"
+  - "waf"
+  - "go"
+  - "web-application-firewall"
+  - "cybersecurity"
+  - "security-tooling"
+  - "reverse-proxy"
+  - "web-server"
+  - "open-source"
